@@ -1,0 +1,73 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #0c0606fb;
+  line-height: 1.6;
+}
+
+/* Container Styling */
+.container {
+  max-width: 960px;
+  margin: 45px auto;
+  padding: 20px;
+  background-color: lab(100% 0.01 -0.01);
+  border: 2px solid #420cd8;
+  border-radius: 8px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2em;
+  color: #1507da;
+}
+
+header p {
+  font-size: 1.5em;
+  color: #d82ebc;
+  font-weight: bold;
+}
+
+/* Section Styling */
+section {
+  margin-bottom: 25px;
+  padding: 10px 0;
+  border-bottom: 2px solid #bb17259c;
+}
+
+section h2 {
+  color: #1529da;
+  margin-bottom: 10px;
+  font-size: 1.4em;
+}
+
+section h3 {
+  margin-top: 15px;
+  font-size: 1.2em;
+  color: #098ea5;
+}
+
+ul {
+  margin-left: 20px;
+  list-style-type: disc;
+}
+
+a {
+  color: #04010cde;
+  text-decoration: indianred;
+}
+
+a:hover {
+  text-decoration: cunderline;
+}
